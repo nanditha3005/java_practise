@@ -1,0 +1,51 @@
+<!-- Array Binding -->
+ <html>
+    <head>
+        <script>
+            let Fruits=["Orange","Apple","Manago","Pineapple"]
+            let Vegetables=["Tamoto","Potato","Drumstick","Cabbage"]
+            let Users=["Anish","Vanish","Punith","Girish"]
+            let Languages=["Kannada","Hindi","English","Tamil"]
+
+            let one=()=>{
+                let data="";
+                Fruits.map((fname,index)=>{
+                    data+="<p>"+index+ "-" +fname+"</p>"
+                })
+                document.getElementById("msg").innerHTML=data;
+            }
+            let two=()=>{
+                let data="";
+                Vegetables.map((fname,index)=>{
+                    data+="<p>"+index+ "-" +fname+"</p>"
+                })
+                document.getElementById("msg").innerHTML=data;
+            }
+
+            let three=()=>{
+                let data="";
+                Users.map((fname,index)=>{
+                    data+="<p>"+index+ "-" +fname+"</p>"
+                })
+                document.getElementById("msg").innerHTML=data;
+            }
+            let four=()=>{
+                let data="";
+                Languages.map((fname,index)=>{
+                    data+="<p>"+index+ "-" +fname+ "</p>"
+                })
+                document.getElementById("msg").innerHTML=data;
+            }
+        </script>
+    </head>
+    <body>
+        <h1>Array Binding</h1>
+        <button onclick="one()">Fruits</button>
+        <button onclick="two()">Vegetables</button>
+        <button onclick="three()">Users</button>
+        <button onclick="four()">Languages</button>
+        <br><br>
+
+        <div id="msg">No Data.....</div>
+    </body>
+ </html>

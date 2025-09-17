@@ -1,0 +1,32 @@
+<!-- Array Manipulation -->
+
+<html>
+    <head>
+        <script>
+            let books=["Maths","Science","Geography","History"]
+            let getBooks=()=>{
+                let data="";
+                for(let i=0;i<books.length;i++){
+                    data+="<p>"+books[i]+"</p>"
+                }
+                document.getElementById("book").innerHTML=data;
+            }
+            let save=()=>{
+                let newBook=document.getElementById("msg").value
+                books.push(newBook)
+                console.log(books)
+                getBooks();
+            }
+
+        </script>
+    </head>
+    <body>
+        <h1>Array Manipulation</h1>
+        <p>
+            Enter Book Name: <input type="text" id="msg">
+        </p>
+        <button onclick="save()">Save Book</button>
+        <br><br>
+        <div id="book"></div>
+    </body>
+</html>

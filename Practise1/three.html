@@ -1,0 +1,66 @@
+<!-- data binding -->
+ <html>
+    <head>
+        <style>
+            #msg{
+                display: grid;
+                grid-template-columns: auto auto auto auto;
+            }
+            p{
+                text-align: center;
+                font-size: 25;
+                color: white;
+                background-color: purple;
+                margin: 20px;
+                padding: 20px;
+            }
+        </style>
+        <script>
+            let one=()=>{
+                let data="";
+                for(let i=0;i<=30;i++){
+                    data+="<p>"+i+ "</p>"
+                }
+                document.getElementById("msg").innerHTML=data;
+            }
+            let two=()=>{
+                let data="";
+                for(let i=30;i<=60;i++){
+                    data+="<p>"+i+ "</p>"
+                }
+                document.getElementById("msg").innerHTML=data;
+            }
+
+            let three=()=>{
+                let data="";
+                for(let i=1;i<=30;i++){
+                    if(i%2===0)
+                    data+="<p>"+i+ "</p>"
+                
+            }
+                document.getElementById("msg").innerHTML=data;
+            }
+
+            let four=()=>{
+                let data="";
+                for(let i=1;i<=30;i++){
+                     if(i%2!=0)
+                    data+="<p>"+i+ "</p>"
+                
+            }
+                document.getElementById("msg").innerHTML=data;
+            }
+
+
+        </script>
+    </head>
+    <body>
+        <h1>Data Binding</h1>
+        <button onclick="one()">print 1 to 30 numbers</button>
+        <button onclick="two()">print 30 to 60 numbers</button>
+        <button onclick="three()">print 1 to 30 even numbers</button>
+        <button onclick="four()">print 1 to 30 odd numbers</button>
+        <br><br>
+        <div id="msg">No Data....</div>
+    </body>
+ </html>
